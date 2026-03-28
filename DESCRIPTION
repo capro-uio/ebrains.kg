@@ -1,0 +1,31 @@
+Package: ebrains.kg
+Title: Interface to the EBRAINS Knowledge Graph API
+Version: 0.0.0.9000
+Authors@R:
+    person("Athanasia Mo", "Mowinckel", , "a.m.mowinckel@psykologi.uio.no", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-5756-0223", GitHub = "drmowinckels"))
+Description: Provides functions to interact with the EBRAINS Knowledge Graph
+    API (<https://kg.ebrains.eu>). Supports querying, creating, and managing
+    knowledge graph instances, types, spaces, and saved queries with
+    OAuth2 authentication.
+License: MIT + file LICENSE
+URL: https://github.com/capro-uio/ebrains.kg, https://capro-uio.github.io/ebrains.kg/
+BugReports: https://github.com/capro-uio/ebrains.kg/issues
+Imports:
+    cli,
+    httr2,
+    jsonlite,
+    rlang
+Suggests:
+    covr,
+    knitr,
+    rmarkdown,
+    spelling,
+    testthat (>= 3.0.0),
+    vcr (>= 0.6.0),
+    withr
+Config/testthat/edition: 3
+Encoding: UTF-8
+Language: en-US
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
