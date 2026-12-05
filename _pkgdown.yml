@@ -1,4 +1,4 @@
-url: ~
+url: https://capro.dev/ebrains.kg/
 template:
   package: capro.pkgdown
   bootstrap: 5
