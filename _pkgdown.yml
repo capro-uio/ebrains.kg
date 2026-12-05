@@ -1,4 +1,5 @@
 url: ~
 template:
+  package: capro.pkgdown
   bootstrap: 5
 

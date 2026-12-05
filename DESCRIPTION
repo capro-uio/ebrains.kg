@@ -25,6 +25,7 @@ Suggests:
     vcr (>= 0.6.0),
     withr
 Config/testthat/edition: 3
+Config/Needs/website: capro-uio/capro.pkgdown
 Encoding: UTF-8
 Language: en-US
 Roxygen: list(markdown = TRUE)
