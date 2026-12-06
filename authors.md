@@ -13,12 +13,12 @@ Source:
 
 Mowinckel A (2026). *ebrains.kg: Interface to the EBRAINS Knowledge
 Graph API*. R package version 0.0.0.9000,
-<https://github.com/capro-uio/ebrains.kg>.
+<https://capro.dev/ebrains.kg/>.
 
     @Manual{,
       title = {ebrains.kg: Interface to the EBRAINS Knowledge Graph API},
       author = {Athanasia Mo Mowinckel},
       year = {2026},
       note = {R package version 0.0.0.9000},
-      url = {https://github.com/capro-uio/ebrains.kg},
+      url = {https://capro.dev/ebrains.kg/},
     }
