@@ -9,7 +9,7 @@ Description: Provides functions to interact with the EBRAINS Knowledge Graph
     knowledge graph instances, types, spaces, and saved queries with
     OAuth2 authentication.
 License: MIT + file LICENSE
-URL: https://github.com/capro-uio/ebrains.kg, https://capro-uio.github.io/ebrains.kg/
+URL: https://capro.dev/ebrains.kg/, https://github.com/capro-uio/ebrains.kg
 BugReports: https://github.com/capro-uio/ebrains.kg/issues
 Imports:
     cli,
